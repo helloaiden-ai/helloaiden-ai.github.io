@@ -1,6 +1,13 @@
 # Third-party notices
 
-This repository bundles several upstream frontend libraries for convenience.
+The portfolio uses locally hosted Latin subsets of DM Sans and Fraunces from Fontsource. The fonts are distributed under the SIL Open Font License 1.1.
+
+- [DM Sans](assets/fonts/dm-sans-LICENSE.txt) from `@fontsource-variable/dm-sans` 6.0.1
+- [Fraunces](assets/fonts/fraunces-LICENSE.txt) from `@fontsource-variable/fraunces` 6.0.2
+
+## Legacy files
+
+The original [Resume template](https://github.com/happysnaker/Resume) by Shirong Lu is credited in [LICENSE](LICENSE). The new homepage does not load its legacy frontend libraries. Those directories are excluded from the Pages build.
 
 These third-party files remain under their own original licenses and are **not** relicensed by the repository MIT license:
 

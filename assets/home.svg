@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 256" fill="none" stroke="#142f28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<title>A house and a magnifying glass</title>
+<defs>
+  <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".75" fill="#16382e" stroke="none"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke-width="1.25"/></pattern>
+  <path id="shine" fill="#fffbed" d="M0-19Q1-2 14 0Q1 2 0 19Q-1 2-14 0Q-1-2 0-19Z"/>
+</defs>
+<path d="M88 206 273 232 433 208 273 169Z" fill="url(#hatch)" stroke="none"/>
+<path d="M128 119 216 48 294 118V211H128Z" fill="#fff7da"/>
+<path d="M294 119H390V211H294Z" fill="#b7cba8"/>
+<path d="M297 126H388V208H297Z" fill="url(#dots)" stroke="none"/>
+<path d="M322 75V31H355V94Z" fill="#fff7da"/>
+<path d="M318 29H359V43H318Z" fill="#f79555"/>
+<path d="M114 116 216 30H328L409 123H296L215 59 125 132Z" fill="#ff864a"/>
+<path d="M216 30 302 123M251 38 325 116M282 38 350 116M313 38 378 116M256 66H358M278 92H381" stroke-width="2.4"/>
+<path d="M110 118 215 28 308 123 296 134 214 51 119 131Z" fill="#ffb57d"/>
+<rect x="147" y="137" width="48" height="45" fill="#acd2ce"/>
+<path d="M171 137V182M147 159H195"/>
+<rect x="217" y="131" width="47" height="80" fill="#4a9872"/>
+<path d="M253 171V177" stroke-width="5"/>
+<circle cx="215" cy="96" r="15" fill="#b7d4ca"/>
+<path d="M108 211H413"/>
+<g transform="translate(356 139) rotate(-44)">
+  <rect x="-10" y="46" width="20" height="67" rx="7" fill="#227453"/>
+  <rect x="-10" y="49" width="20" height="17" rx="3" fill="#ff9352"/>
+  <circle r="55" fill="#fff9e8"/>
+  <circle r="46" fill="#c6dfd0"/>
+  <path d="M-25-27V22H27M-17 8-4-7 7-2 25-23M12-23H25V-11" transform="rotate(44)" stroke-width="4.3"/>
+</g>
+<use href="#shine" x="99" y="70"/><use href="#shine" transform="translate(448 143) scale(.62)"/>
+<path d="M110 168 95 166M112 180 100 187M401 76 413 63M410 93 428 87"/>
+</svg>

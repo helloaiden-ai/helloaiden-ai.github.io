@@ -1,0 +1,14 @@
+title: Dengchi Ai
+description: Product and business analysis, market research and product decisions
+url: https://helloaiden-ai.github.io
+# Serve only the portfolio, its assets and the project reports.
+exclude:
+  - CSS
+  - JS
+  - images
+  - svg
+  - config
+  - tools
+  - README.md
+  - LICENSE
+  - THIRD_PARTY_NOTICES.md

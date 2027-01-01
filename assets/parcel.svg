@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 256" fill="none" stroke="#142f28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<title>An open parcel and a Japanese yen price tag</title>
+<defs>
+  <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".75" fill="#16382e" stroke="none"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke-width="1.25"/></pattern>
+  <path id="shine" fill="#fffbed" d="M0-19Q1-2 14 0Q1 2 0 19Q-1 2-14 0Q-1-2 0-19Z"/>
+</defs>
+<path d="M91 209 251 237 428 206 309 182Z" fill="url(#hatch)" stroke="none"/>
+<path d="m161 106 103-30 114 30-99 54Z" fill="#547d58"/>
+<path d="m161 106-28-41 101-26 30 37ZM264 76 301 36 405 69 378 106Z" fill="#ffad6e"/>
+<g transform="translate(230 11) rotate(7)">
+  <path d="M0 6 10 0 20 6 30 0 40 6 50 0 60 6 70 0 80 6 90 0V120H0Z" fill="#fffbed"/>
+  <path d="M14 24H46M14 36H53M14 48H40M65 24H75M65 36H75M65 48H75M14 63H75M14 82H27M51 82H76" stroke-width="3"/>
+</g>
+<path d="M160 105 274 137V228L160 193Z" fill="#ffae6c"/>
+<path d="M274 137 378 106V195L274 228Z" fill="#ee8147"/>
+<path d="M275 138 377 109V193L275 227Z" fill="url(#dots)" stroke="none"/>
+<path d="M195 119 225 128V212L195 203Z" fill="#ffe5aa"/>
+<path d="M160 105 274 137 241 166 124 133ZM274 137 378 106 413 136 309 171Z" fill="#ffcb88"/>
+<path d="M390 143Q392 180 360 174L353 163" stroke-width="3"/>
+<g transform="translate(357 148) rotate(20)">
+  <path d="M0 0 30 16V66H-30V16Z" fill="#cff1bc"/>
+  <circle cy="11" r="3" fill="#fffbed"/>
+  <path d="m-11 24 11 14 11-14M-10 39H10M-10 46H10M0 39V56" stroke-width="3.5"/>
+</g>
+<use href="#shine" x="91" y="103"/><use href="#shine" x="435" y="156" transform="translate(4 -18)"/>
+<path d="m126 34 9 10m13-19 4 14m260 49 17-11m-13 25 19-2"/>
+</svg>

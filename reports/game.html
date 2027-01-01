@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love and Deepspace · A merchandise decision for Japan</title>
+<style>:root{--ink:#142842;--muted:#465d74;--line:#d6e0e9;--pale:#f4f7fb;--teal:#086d61;--rust:#b14231;--blue:#354fa9}
+*{box-sizing:border-box}
+html{scroll-padding-top:72px}
+body{margin:0;color:var(--ink);background:var(--pale);font:17px/1.53 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1120px,91vw);margin:auto}
+header{background:#102039;color:white;position:sticky;top:0;z-index:2}
+nav,.row,.controls,.week-control,.barrow,#point,.entry{display:flex;align-items:center;justify-content:space-between;gap:14px}
+nav{min-height:62px}nav div{display:flex;gap:28px}
+nav a,.jump{color:inherit;text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover,.jump:hover{text-decoration:underline;text-underline-offset:5px}
+.star{color:#ffa783;font-size:21px;vertical-align:middle;margin-right:5px}
+.brand{font-size:18px;letter-spacing:-.3px}
+.hero{background:#142842;color:white}
+.headline{display:grid;grid-template-columns:1.55fr 1fr;gap:48px;align-items:center;padding:56px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:1.7px;color:var(--blue)}
+.hero .eyebrow,.result .eyebrow{color:#b7caff}
+h1,h2,.huge{font:normal clamp(40px,5.5vw,71px)/1.04 Georgia,serif;letter-spacing:-.04em;margin:19px 0}
+h2{font-size:clamp(32px,3.8vw,48px);margin:12px 0}
+h3{font-size:19px;line-height:1.32;margin:0 0 11px;letter-spacing:-.3px}
+p{margin:6px 0;color:var(--muted)}
+.hero p{color:#d8e3f0;font-size:19px;max-width:610px}
+.jump{display:inline-block;margin-top:16px;color:#ffbea1}
+.illustration{width:100%;max-width:420px;justify-self:end}
+section{padding:54px 0 0}
+section+section{margin-top:42px;border-top:1px solid #bdc9d6}
+.intro{max-width:850px;font-size:18px;margin:12px 0 23px}
+article{padding:28px 30px;background:#fff;border-radius:12px;border:1px solid var(--line);box-shadow:0 4px 20px #16385906}
+label{font-size:14px;color:var(--muted);font-weight:600;display:block;min-width:0}
+select,input,button{display:block;max-width:100%;margin-top:5px;background:white;padding:9px 10px;border:1px solid #8fa4ba;border-radius:5px;color:var(--ink);font:600 15px "Segoe UI",Arial,sans-serif}
+select,button,summary,input[type=range]{cursor:pointer}
+button{color:var(--blue);font-size:14px;margin:0}
+button:hover{background:#eff3ff}
+:focus-visible{outline:3px solid #ff985e;outline-offset:2px}
+.controls{justify-content:flex-start;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:21px;margin-bottom:26px}
+.controls div{margin-left:auto;font-size:15px;align-self:end;color:var(--muted);padding-bottom:8px}
+.split,.context,.calcgrid{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+.context{margin:26px 0 12px}
+.context p,.steps p,details p{font-size:16px}
+.barrow{display:grid;grid-template-columns:76px 1fr 54px;font-size:16px;min-height:47px}
+.barrow b{text-align:right}
+.track{background:#e8eef5;height:12px;border-radius:2px}
+.track i{display:block;height:100%;border-radius:2px}
+.supply .barrow{grid-template-columns:116px 1fr 48px;min-height:42px}
+.small,#legend,#point{font-size:14px;color:var(--muted)}
+#legend{display:flex;gap:18px;font-weight:650}
+#legend i{width:10px;height:10px;display:inline-block;margin-right:5px;border-radius:50%}
+#linechart svg{width:100%;display:block}
+.week-control{font-size:13px}
+#cursor{flex:1;min-width:90px;accent-color:var(--blue);padding:0;margin:0}
+#point{font-weight:600;flex-wrap:wrap;gap:3px 8px;min-height:27px}
+.note{font-size:16px;color:#233f60;background:#eef3ff;border-left:3px solid var(--blue);padding:13px 15px;margin:22px 0 0}
+details{border-top:1px solid var(--line);padding-top:18px;margin-top:23px}
+summary{font-size:16px;color:var(--blue);font-weight:650}
+details[open] summary{margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35;margin:12px 0}
+th,td{text-align:right;padding:8px 4px;border-bottom:1px solid #dee5ec}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{font-weight:600}thead th{color:var(--muted)}
+.row h3{margin:0}
+.calcgrid{margin-top:23px;grid-template-columns:1.2fr 1fr;gap:36px}
+#fields{display:grid;grid-template-columns:1fr 1fr;gap:13px 18px;margin-bottom:18px}
+#fields label{display:flex;flex-direction:column;justify-content:space-between}
+input[type=number]{width:100%}
+.result{border-radius:8px;padding:27px;background:var(--ink);color:#fff;align-self:start}
+.huge{font-size:clamp(44px,6vw,66px);color:#ffb492;margin:12px 0;overflow-wrap:anywhere}
+#reason{color:#dce7f3;font-size:16px}
+#metrics{margin-top:19px}
+.entry{border-top:1px solid #415673;padding:12px 0;font-size:15px}
+.entry b{overflow-wrap:anywhere;text-align:right}
+.steps{padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:29px 0}
+.steps li{border-top:3px solid #829bd1;padding:13px 0}
+footer{border-top:1px solid #bdc9d6;color:var(--muted);padding:24px 0 40px;font-size:14px}
+@media(max-width:850px){
+.split,.calcgrid{grid-template-columns:1fr;gap:26px}
+.headline{gap:15px;grid-template-columns:1.55fr 1fr;padding:40px 0}
+.hero p{font-size:17px}
+.controls div{margin:0;padding:0}
+.steps{gap:17px}
+}
+@media(max-width:620px){
+header{position:static}html{scroll-padding-top:10px}nav{gap:8px;flex-wrap:wrap;padding:12px 0}
+.brand{font-size:16px}nav div{gap:19px}nav a{font-size:14px}
+.headline,.context,.steps{display:block}.illustration{display:none}
+.headline{padding:32px 0}article{padding:18px 14px}section{padding-top:32px}
+h1{font-size:42px}h2{font-size:33px}h3{font-size:17px}
+.context>div+div{margin-top:19px}
+.intro{font-size:16px}.controls label,select{width:100%}
+.barrow,.supply .barrow{gap:8px;min-height:38px;font-size:15px}
+.supply .barrow{grid-template-columns:104px 1fr 42px}
+small,.small,#point,.controls div{font-size:13px}.note{font-size:15px}
+th,td{font-size:13px;padding:7px 3px;overflow-wrap:normal}
+#fields{gap:11px}#fields label{font-size:13px}
+.result{padding:18px}.entry{font-size:14px}.steps li{margin:10px 0}
+}
+@media(max-width:375px){
+#fields{grid-template-columns:1fr}
+th,td{font-size:12px;padding:7px 2px}
+#robust table th,#robust td{font-size:11px}
+.row{flex-wrap:wrap}
+}
+@media print{header{position:static}.illustration{display:none}article,header,.hero,.result{print-color-adjust:exact}section,article{break-inside:avoid}.jump{display:none}}
+</style>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<style>
+.portfolio-links{background:#faf9f2;color:#132f28;border-bottom:1px solid #cdd4c8;display:flex;flex-wrap:wrap;
+align-items:center;justify-content:space-between;gap:12px;padding:13px max(5%,(100vw - 1120px)/2);
+font:600 15px/1.5 "Segoe UI",Arial,sans-serif}
+.portfolio-links a{color:inherit;text-decoration:none}
+.portfolio-links a:hover,.portfolio-links a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:450px){.portfolio-links{font-size:13px}}
+@media print{.portfolio-links{display:none}}
+</style>
+</head>
+<body>
+<div class="portfolio-links" role="navigation" aria-label="Portfolio"><a href="../index.html#game">← Back to portfolio</a><a href="https://github.com/helloaiden-ai/GameIP-Market-Analysis">View on GitHub ↗</a></div>
+
+<header><nav class="wrap"><a class="brand" href="#top"><span class="star" aria-hidden="true">✦</span> Love and Deepspace</a>
+<div><a href="#interest">Interest</a><a href="#supply">Supply</a><a href="#pilot">Pilot</a></div></nav></header>
+<main id="top">
+<div class="hero"><div class="wrap headline">
+<div><div class="eyebrow">JAPAN &nbsp; / &nbsp; MERCHANDISE RESEARCH</div>
+<h1>Should we test a<br>Sylus puzzle?</h1>
+<p>Caleb and Sylus drew the same average search interest over 13 weeks. Only Sylus had a dedicated marketplace sample. Refresh both searches before testing a small batch.</p>
+<a href="#pilot" class="jump">Explore the pilot costs &nbsp; ↘</a></div>
+<svg viewBox="0 0 370 280" class="illustration" aria-hidden="true">
+<g fill="none" stroke="#7186ac" opacity=".55"><ellipse cx="187" cy="142" rx="178" ry="81" transform="rotate(-28 187 142)"/><circle cx="187" cy="142" r="127" stroke-dasharray="3 7"/><path d="M37 139H339M186 4V274" stroke-dasharray="2 7"/></g>
+<g transform="rotate(-11 176 135)">
+<path fill="#899fff" d="M70 49H178V98C146 78 146 141 178 121V167H135C155 134 90 134 110 167H70Z"/>
+<path fill="#f3a185" d="M185 54H293V172H249C269 205 205 205 225 172H185V126C153 146 153 83 185 103Z"/>
+<path fill="#d8e4fe" d="M70 174H110C90 141 155 141 135 174H178V244H70Z"/>
+<path fill="#476994" d="M185 179H225C205 212 269 212 249 179H293V249H185Z"/>
+<g fill="#fff9ee"><path d="M110 66Q111 92 137 93Q111 94 110 120Q109 94 83 93Q109 92 110 66Z"/><circle cx="265" cy="83" r="5"/></g>
+<g fill="none" stroke="#223757" stroke-width="2.2"><path d="M90 218L111 196L133 207L161 185"/><circle cx="111" cy="196" r="3" fill="#223757"/></g>
+</g><circle cx="33" cy="204" r="5" fill="#ffc8a7"/><circle cx="333" cy="70" r="4" fill="#c4d2ff"/>
+</svg>
+</div></div>
+<div class="wrap">
+<noscript>Enable JavaScript for the controls or see the static results in README.md.</noscript>
+<section id="interest">
+<div class="eyebrow">01 &nbsp; / &nbsp; CHARACTER INTEREST</div>
+<h2>Who should make the shortlist?</h2>
+<p class="intro">Compare five Japanese search terms on the same Google Trends scale. Change the window to see how a single spike can move the ranking.</p>
+<article>
+<div class="controls">
+<label>Period<select id="period" aria-label="Period"></select></label>
+<label>Lookback<select id="weeks" aria-label="Lookback in weeks"></select></label>
+<div id="span"></div></div>
+<div class="split">
+<div><h3>Average weekly index</h3><div id="ranking" aria-live="polite"></div></div>
+<div class="lines"><h3>Weekly indices for the top two</h3><div id="legend"></div>
+<div id="linechart"></div>
+<label class="week-control">Inspect a week<input type="range" min="0" max="12" value="12" id="cursor"></label>
+<div id="point" aria-live="polite"></div>
+</div></div>
+<p class="note" id="windowNote"></p>
+<details><summary>Compare medians, peaks and zero weeks</summary><div id="robust"></div>
+<p>Omit one week at a time and recount first places, including ties. Totals can exceed the number of weeks. A zero is retained as reported. It need not mean that nobody searched.</p></details>
+</article>
+<div class="context"><div><h3>Why keep two names?</h3>
+<p>In the aligned quarter each leader scored 190 index points over 13 weeks. Adding the week of 29 June and dropping the oldest week moves Sylus ahead. That extra week overlaps the marketplace reference date.</p></div>
+<div><h3>Why change the model?</h3><p>The old SVD score measured deviations from each character’s own history. It lost the differences in average level needed for product selection.</p></div></div>
+<details class="evidence"><summary>See the historical shortlist test</summary>
+<p>At 16 successive cutoffs, pick two characters using only past rows. Count a hit when one pick leads the next four weeks on average. The four- and eight-week rules each scored one more hit than the quarterly rule. Caleb or Sylus led 15 of the 16 periods.</p>
+<div id="replay"></div><p>These are retrospective checks on one export. They cannot establish who would buy merchandise.</p></details>
+</section>
+<section id="supply">
+<div class="eyebrow">02 &nbsp; / &nbsp; MERCARI JAPAN</div>
+<h2>What could shoppers find?</h2>
+<p class="intro">The July 2025 sample includes 7,726 distinct listings whose titles name both the game and Sylus. None matched the puzzle terms. The separate puzzle search also returned no game matches.</p>
+<article>
+<div class="controls">
+<label>Count listings<select id="measure"><option value="active">Active at collection</option><option value="total">All observed statuses</option><option value="created_in_window">Created in the aligned quarter</option><option value="active_created_in_window">Created in quarter and active</option><option value="active_single_tag">Active with one format tag</option></select></label>
+<div id="base"></div></div>
+<div class="split supply">
+<div><h3>Listings by title keyword</h3><div id="formats" aria-live="polite"></div></div>
+<div><h3>Asking prices for active listings</h3><div id="prices"></div>
+<p class="small">Price quartiles always use the full active sample. Bundles can raise the asking price. A dash means no observed price.</p></div></div>
+<p id="supplyNote" class="note"></p>
+<details><summary>See the sample and exclusions</summary><div id="flow"></div>
+<p>After deduplication, 3,541 of the strict Sylus matches had none of the six format tags and 182 had more than one. The second sample used a category filter and a different sort order. Neither sample is a complete inventory.</p></details>
+</article>
+<div class="context"><div><h3>A missing title is a research question</h3>
+<p>Products may use different wording, be bundled, appear on other platforms or attract little demand. A zero count cannot distinguish among these explanations.</p></div>
+<div><h3>What about Caleb?</h3>
+<p>Caleb led the 13 weeks through the March 2026 export. Refresh both characters’ listings with matched searches before spending. The July snapshot cannot establish a current shortage for either.</p></div></div>
+</section>
+<section id="pilot">
+<div class="eyebrow">03 &nbsp; / &nbsp; PRODUCT TEST</div>
+<h2>What would make a pilot viable?</h2>
+<p class="intro">Compare a compact Sylus desk puzzle with an acrylic stand using the same artwork, price and traffic source. Secure permission and supplier quotes first. The figures below are adjustable planning assumptions.</p>
+<article class="calculator">
+<div class="row"><h3>Puzzle unit economics</h3><button id="reset">Reset assumptions</button></div>
+<div class="calcgrid">
+<form id="inputs"><div id="fields"></div><p class="small">All costs in Japanese yen. The percentage is a combined allowance for variable fees and royalties. Include any acquisition or other incremental costs before committing.</p></form>
+<div class="result" aria-live="polite"><div class="eyebrow">MINIMUM RETAINED ORDERS</div>
+<div class="huge" id="target"></div><div id="reason"></div><div id="metrics"></div></div>
+</div>
+<details><summary>How the threshold works</summary>
+<p>Contribution per order equals price after percentage costs, less production, packing and fulfilment. Divide fixed costs by contribution and round up. The order threshold is the larger of that break-even count and the supplier minimum. Each retained order represents one unit.</p>
+<p>The proposed ¥2,200 price is close to the general puzzle median of ¥2,199 and a third above the stand median of ¥1,650. Try the stand price in the calculator. Under the same costs, the puzzle would need 429 retained orders. The calculator holds buyer behaviour outside the model.</p></details>
+</article>
+<ol class="steps">
+<li><strong>Refresh and screen</strong><p>Check new listings, alternate names, licensed channels and supplier terms. Stop if permissions, margin or fulfilment are unresolved.</p></li>
+<li><strong>Test one variable</strong><p>Randomly assign visitors to the puzzle or stand. Record paid orders after cancellations. Fix the sample size and refund window before starting.</p></li>
+<li><strong>Decide on the batch</strong><p>Advance only if orders clear the threshold and net contribution per visitor beats the control with adequate evidence. Otherwise pause or redesign.</p></li>
+</ol>
+</section>
+<footer>Japan · 117 weekly search observations per character · Two Mercari snapshots<br>Independent historical research. No manufacturer quotes, customer orders or pilot results are claimed.</footer>
+</div>
+</main>
+<script id="data" type="application/json">{"interest":{"names":["Caleb","Xavier","Zayne","Sylus","Rafayel"],"dates":["2023-12-17","2023-12-24","2023-12-31","2024-01-07","2024-01-14","2024-01-21","2024-01-28","2024-02-04","2024-02-11","2024-02-18","2024-02-25","2024-03-03","2024-03-10","2024-03-17","2024-03-24","2024-03-31","2024-04-07","2024-04-14","2024-04-21","2024-04-28","2024-05-05","2024-05-12","2024-05-19","2024-05-26","2024-06-02","2024-06-09","2024-06-16","2024-06-23","2024-06-30","2024-07-07","2024-07-14","2024-07-21","2024-07-28","2024-08-04","2024-08-11","2024-08-18","2024-08-25","2024-09-01","2024-09-08","2024-09-15","2024-09-22","2024-09-29","2024-10-06","2024-10-13","2024-10-20","2024-10-27","2024-11-03","2024-11-10","2024-11-17","2024-11-24","2024-12-01","2024-12-08","2024-12-15","2024-12-22","2024-12-29","2025-01-05","2025-01-12","2025-01-19","2025-01-26","2025-02-02","2025-02-09","2025-02-16","2025-02-23","2025-03-02","2025-03-09","2025-03-16","2025-03-23","2025-03-30","2025-04-06","2025-04-13","2025-04-20","2025-04-27","2025-05-04","2025-05-11","2025-05-18","2025-05-25","2025-06-01","2025-06-08","2025-06-15","2025-06-22","2025-06-29","2025-07-06","2025-07-13","2025-07-20","2025-07-27","2025-08-03","2025-08-10","2025-08-17","2025-08-24","2025-08-31","2025-09-07","2025-09-14","2025-09-21","2025-09-28","2025-10-05","2025-10-12","2025-10-19","2025-10-26","2025-11-02","2025-11-09","2025-11-16","2025-11-23","2025-11-30","2025-12-07","2025-12-14","2025-12-21","2025-12-28","2026-01-04","2026-01-11","2026-01-18","2026-01-25","2026-02-01","2026-02-08","2026-02-15","2026-02-22","2026-03-01","2026-03-08"],"values":[[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[29,16,23,0,33],[15,21,19,0,35],[19,36,32,0,32],[17,24,23,0,23],[0,20,22,0,27],[0,21,16,0,24],[0,18,10,0,27],[0,21,10,0,14],[0,0,0,0,0],[0,9,10,0,12],[0,0,0,0,13],[0,12,11,0,17],[0,0,0,0,0],[0,9,0,0,0],[0,0,0,0,0],[0,0,0,0,11],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0],[0,12,0,0,0],[0,0,0,10,0],[0,10,9,45,11],[11,14,10,74,12],[0,9,11,42,0],[0,0,12,35,18],[0,0,14,24,13],[0,8,13,25,0],[0,15,0,27,15],[0,13,18,15,14],[0,10,19,16,14],[0,8,8,15,13],[0,14,0,23,0],[0,0,0,15,0],[0,17,11,16,8],[0,16,9,16,13],[0,16,24,23,0],[0,0,0,25,9],[0,13,0,13,0],[0,0,0,9,0],[0,0,0,11,9],[0,9,0,9,9],[0,0,0,16,0],[0,0,0,26,0],[0,0,0,22,0],[0,0,0,12,0],[10,11,11,14,10],[0,11,12,21,12],[39,16,10,18,12],[30,23,16,26,21],[100,17,18,29,15],[93,21,22,27,17],[58,18,17,34,10],[47,18,13,32,22],[35,17,11,23,14],[33,14,19,29,23],[23,11,10,29,16],[19,9,15,18,11],[15,13,0,22,11],[36,9,11,26,13],[25,18,0,16,11],[18,11,15,22,9],[12,0,0,25,9],[10,10,12,13,0],[17,0,0,15,10],[20,0,12,15,11],[16,9,0,12,0],[10,0,10,22,0],[10,11,0,17,0],[13,9,0,0,0],[17,0,9,9,8],[12,0,10,12,0],[10,0,10,12,13],[10,9,0,13,10],[13,10,13,13,8],[10,0,8,14,10],[13,11,0,11,0],[9,13,9,13,0],[11,9,10,17,0],[14,0,9,11,10],[10,9,0,10,9],[11,0,0,14,0],[12,13,19,13,8],[11,10,0,0,10],[0,10,0,12,0],[12,10,13,0,0],[0,0,0,12,0],[9,14,0,11,0],[8,9,9,8,0],[8,0,0,10,9],[0,0,0,10,0],[11,0,0,10,0],[0,0,0,8,0],[0,0,0,0,0],[10,0,0,0,0],[0,0,0,14,0],[8,8,10,13,0],[15,0,0,12,0],[9,0,0,0,0],[13,10,11,14,20],[18,9,9,11,13],[16,14,13,19,11],[31,17,23,26,23],[24,14,17,28,18],[23,23,17,15,18],[20,13,0,12,16],[10,11,0,12,0],[15,2,3,19,17],[15,10,54,16,21],[11,7,12,11,9]],"windows":{"Aligned quarter":{"4":{"start":"2025-06-01","last":"2025-06-22","rows":[{"name":"Caleb","rank":1,"mean":13.0,"median":12.5,"zeros":0,"peak":17,"leave_one_out_leads":4},{"name":"Sylus","rank":2,"mean":8.25,"median":10.5,"zeros":1,"peak":12,"leave_one_out_leads":0},{"name":"Zayne","rank":3,"mean":7.25,"median":9.5,"zeros":1,"peak":10,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":5.25,"median":4.0,"zeros":2,"peak":13,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":2.25,"median":0.0,"zeros":3,"peak":9,"leave_one_out_leads":0}]},"8":{"start":"2025-05-04","last":"2025-06-22","rows":[{"name":"Caleb","rank":1,"mean":13.5,"median":12.5,"zeros":0,"peak":20,"leave_one_out_leads":7},{"name":"Sylus","rank":2,"mean":12.375,"median":12.0,"zeros":1,"peak":22,"leave_one_out_leads":1},{"name":"Zayne","rank":3,"mean":6.375,"median":9.5,"zeros":3,"peak":12,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":4.0,"median":0.0,"zeros":5,"peak":13,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":3.625,"median":0.0,"zeros":5,"peak":11,"leave_one_out_leads":0}]},"13":{"start":"2025-03-30","last":"2025-06-22","rows":[{"name":"Caleb","rank":1,"mean":14.615384615384615,"median":13.0,"zeros":0,"peak":25,"leave_one_out_leads":7},{"name":"Sylus","rank":1,"mean":14.615384615384615,"median":15.0,"zeros":1,"peak":25,"leave_one_out_leads":7},{"name":"Zayne","rank":3,"mean":6.0,"median":9.0,"zeros":6,"peak":15,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":5.461538461538462,"median":8.0,"zeros":6,"peak":13,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":5.230769230769231,"median":0.0,"zeros":7,"peak":18,"leave_one_out_leads":0}]},"26":{"start":"2024-12-29","last":"2025-06-22","rows":[{"name":"Caleb","rank":1,"mean":27.615384615384617,"median":18.5,"zeros":1,"peak":100,"leave_one_out_leads":26},{"name":"Sylus","rank":2,"mean":20.153846153846153,"median":21.5,"zeros":1,"peak":34,"leave_one_out_leads":0},{"name":"Rafayel","rank":3,"mean":10.307692307692308,"median":11.0,"zeros":6,"peak":23,"leave_one_out_leads":0},{"name":"Xavier","rank":4,"mean":10.192307692307692,"median":11.0,"zeros":7,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":5,"mean":9.692307692307692,"median":10.5,"zeros":7,"peak":22,"leave_one_out_leads":0}]},"52":{"start":"2024-06-30","last":"2025-06-22","rows":[{"name":"Sylus","rank":1,"mean":21.192307692307693,"median":19.5,"zeros":1,"peak":74,"leave_one_out_leads":52},{"name":"Caleb","rank":2,"mean":14.211538461538462,"median":10.0,"zeros":25,"peak":100,"leave_one_out_leads":0},{"name":"Xavier","rank":3,"mean":8.615384615384615,"median":9.5,"zeros":18,"peak":23,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":8.384615384615385,"median":10.0,"zeros":18,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":5,"mean":8.096153846153847,"median":10.0,"zeros":20,"peak":24,"leave_one_out_leads":0}]}},"With overlap week":{"4":{"start":"2025-06-08","last":"2025-06-29","rows":[{"name":"Caleb","rank":1,"mean":12.25,"median":11.0,"zeros":0,"peak":17,"leave_one_out_leads":3},{"name":"Sylus","rank":2,"mean":11.5,"median":12.0,"zeros":0,"peak":13,"leave_one_out_leads":1},{"name":"Rafayel","rank":3,"mean":7.75,"median":9.0,"zeros":1,"peak":13,"leave_one_out_leads":0},{"name":"Zayne","rank":4,"mean":7.25,"median":9.5,"zeros":1,"peak":10,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":2.25,"median":0.0,"zeros":3,"peak":9,"leave_one_out_leads":0}]},"8":{"start":"2025-05-11","last":"2025-06-29","rows":[{"name":"Caleb","rank":1,"mean":12.25,"median":11.0,"zeros":0,"peak":17,"leave_one_out_leads":5},{"name":"Sylus","rank":2,"mean":12.125,"median":12.0,"zeros":1,"peak":22,"leave_one_out_leads":3},{"name":"Zayne","rank":3,"mean":4.875,"median":4.5,"zeros":4,"peak":10,"leave_one_out_leads":0},{"name":"Xavier","rank":4,"mean":4.75,"median":4.5,"zeros":4,"peak":11,"leave_one_out_leads":0},{"name":"Rafayel","rank":5,"mean":3.875,"median":0.0,"zeros":5,"peak":13,"leave_one_out_leads":0}]},"13":{"start":"2025-04-06","last":"2025-06-29","rows":[{"name":"Sylus","rank":1,"mean":14.384615384615385,"median":13.0,"zeros":1,"peak":25,"leave_one_out_leads":12},{"name":"Caleb","rank":2,"mean":13.461538461538462,"median":12.0,"zeros":0,"peak":20,"leave_one_out_leads":2},{"name":"Zayne","rank":3,"mean":6.0,"median":9.0,"zeros":6,"peak":15,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":5.384615384615385,"median":8.0,"zeros":6,"peak":13,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":4.538461538461538,"median":0.0,"zeros":7,"peak":11,"leave_one_out_leads":0}]},"26":{"start":"2025-01-05","last":"2025-06-29","rows":[{"name":"Caleb","rank":1,"mean":28.0,"median":18.5,"zeros":0,"peak":100,"leave_one_out_leads":26},{"name":"Sylus","rank":2,"mean":19.846153846153847,"median":20.0,"zeros":1,"peak":34,"leave_one_out_leads":0},{"name":"Rafayel","rank":3,"mean":10.23076923076923,"median":11.0,"zeros":6,"peak":23,"leave_one_out_leads":0},{"name":"Xavier","rank":4,"mean":10.115384615384615,"median":10.5,"zeros":7,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":5,"mean":9.23076923076923,"median":10.0,"zeros":8,"peak":22,"leave_one_out_leads":0}]},"52":{"start":"2024-07-07","last":"2025-06-29","rows":[{"name":"Sylus","rank":1,"mean":21.25,"median":19.5,"zeros":1,"peak":74,"leave_one_out_leads":52},{"name":"Caleb","rank":2,"mean":14.403846153846153,"median":10.0,"zeros":24,"peak":100,"leave_one_out_leads":0},{"name":"Xavier","rank":3,"mean":8.788461538461538,"median":9.5,"zeros":17,"peak":23,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":8.576923076923077,"median":10.0,"zeros":17,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":5,"mean":8.096153846153847,"median":10.0,"zeros":20,"peak":24,"leave_one_out_leads":0}]}},"Later update":{"4":{"start":"2026-02-15","last":"2026-03-08","rows":[{"name":"Zayne","rank":1,"mean":17.25,"median":7.5,"zeros":1,"peak":54,"leave_one_out_leads":3},{"name":"Sylus","rank":2,"mean":14.5,"median":14.0,"zeros":0,"peak":19,"leave_one_out_leads":1},{"name":"Caleb","rank":3,"mean":12.75,"median":13.0,"zeros":0,"peak":15,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":11.75,"median":13.0,"zeros":1,"peak":21,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":7.5,"median":8.5,"zeros":0,"peak":11,"leave_one_out_leads":0}]},"8":{"start":"2026-01-18","last":"2026-03-08","rows":[{"name":"Caleb","rank":1,"mean":18.625,"median":17.5,"zeros":0,"peak":31,"leave_one_out_leads":8},{"name":"Sylus","rank":2,"mean":17.375,"median":15.5,"zeros":0,"peak":28,"leave_one_out_leads":0},{"name":"Zayne","rank":3,"mean":15.75,"median":14.5,"zeros":2,"peak":54,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":15.25,"median":17.5,"zeros":1,"peak":23,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":12.125,"median":12.0,"zeros":0,"peak":23,"leave_one_out_leads":0}]},"13":{"start":"2025-12-14","last":"2026-03-08","rows":[{"name":"Caleb","rank":1,"mean":16.923076923076923,"median":15.0,"zeros":0,"peak":31,"leave_one_out_leads":13},{"name":"Sylus","rank":2,"mean":15.0,"median":14.0,"zeros":1,"peak":28,"leave_one_out_leads":0},{"name":"Rafayel","rank":3,"mean":12.76923076923077,"median":16.0,"zeros":3,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":4,"mean":12.23076923076923,"median":11.0,"zeros":4,"peak":54,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":10.0,"median":10.0,"zeros":2,"peak":23,"leave_one_out_leads":0}]},"26":{"start":"2025-09-14","last":"2026-03-08","rows":[{"name":"Sylus","rank":1,"mean":11.653846153846153,"median":12.0,"zeros":4,"peak":28,"leave_one_out_leads":26},{"name":"Caleb","rank":2,"mean":11.0,"median":10.5,"zeros":6,"peak":31,"leave_one_out_leads":0},{"name":"Zayne","rank":3,"mean":7.346153846153846,"median":0.0,"zeros":14,"peak":54,"leave_one_out_leads":0},{"name":"Xavier","rank":4,"mean":6.961538461538462,"median":8.5,"zeros":10,"peak":23,"leave_one_out_leads":0},{"name":"Rafayel","rank":5,"mean":6.730769230769231,"median":0.0,"zeros":15,"peak":23,"leave_one_out_leads":0}]},"52":{"start":"2025-03-16","last":"2026-03-08","rows":[{"name":"Sylus","rank":1,"mean":12.884615384615385,"median":12.5,"zeros":6,"peak":28,"leave_one_out_leads":52},{"name":"Caleb","rank":2,"mean":12.51923076923077,"median":11.5,"zeros":6,"peak":36,"leave_one_out_leads":0},{"name":"Xavier","rank":3,"mean":6.826923076923077,"median":9.0,"zeros":20,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":4,"mean":6.6923076923076925,"median":1.5,"zeros":26,"peak":54,"leave_one_out_leads":0},{"name":"Rafayel","rank":5,"mean":6.4423076923076925,"median":8.0,"zeros":25,"peak":23,"leave_one_out_leads":0}]}},"Update without last week":{"4":{"start":"2026-02-08","last":"2026-03-01","rows":[{"name":"Caleb","rank":1,"mean":15.0,"median":15.0,"zeros":0,"peak":20,"leave_one_out_leads":1},{"name":"Sylus","rank":2,"mean":14.75,"median":14.0,"zeros":0,"peak":19,"leave_one_out_leads":0},{"name":"Zayne","rank":3,"mean":14.25,"median":1.5,"zeros":2,"peak":54,"leave_one_out_leads":3},{"name":"Rafayel","rank":4,"mean":13.5,"median":16.5,"zeros":1,"peak":21,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":9.0,"median":10.5,"zeros":0,"peak":13,"leave_one_out_leads":0}]},"8":{"start":"2026-01-11","last":"2026-03-01","rows":[{"name":"Caleb","rank":1,"mean":19.25,"median":18.0,"zeros":0,"peak":31,"leave_one_out_leads":6},{"name":"Sylus","rank":2,"mean":18.375,"median":17.5,"zeros":0,"peak":28,"leave_one_out_leads":2},{"name":"Zayne","rank":3,"mean":15.875,"median":15.0,"zeros":2,"peak":54,"leave_one_out_leads":0},{"name":"Rafayel","rank":4,"mean":15.5,"median":17.5,"zeros":1,"peak":23,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":13.0,"median":13.5,"zeros":0,"peak":23,"leave_one_out_leads":0}]},"13":{"start":"2025-12-07","last":"2026-03-01","rows":[{"name":"Caleb","rank":1,"mean":16.692307692307693,"median":15.0,"zeros":0,"peak":31,"leave_one_out_leads":13},{"name":"Sylus","rank":2,"mean":15.153846153846153,"median":14.0,"zeros":1,"peak":28,"leave_one_out_leads":0},{"name":"Rafayel","rank":3,"mean":12.076923076923077,"median":16.0,"zeros":4,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":3,"mean":12.076923076923077,"median":10.0,"zeros":4,"peak":54,"leave_one_out_leads":0},{"name":"Xavier","rank":5,"mean":10.076923076923077,"median":10.0,"zeros":2,"peak":23,"leave_one_out_leads":0}]},"26":{"start":"2025-09-07","last":"2026-03-01","rows":[{"name":"Sylus","rank":1,"mean":11.23076923076923,"median":12.0,"zeros":5,"peak":28,"leave_one_out_leads":21},{"name":"Caleb","rank":2,"mean":11.0,"median":10.5,"zeros":6,"peak":31,"leave_one_out_leads":5},{"name":"Xavier","rank":3,"mean":7.076923076923077,"median":9.0,"zeros":10,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":4,"mean":6.884615384615385,"median":0.0,"zeros":15,"peak":54,"leave_one_out_leads":0},{"name":"Rafayel","rank":5,"mean":6.769230769230769,"median":0.0,"zeros":15,"peak":23,"leave_one_out_leads":0}]},"52":{"start":"2025-03-09","last":"2026-03-01","rows":[{"name":"Sylus","rank":1,"mean":13.01923076923077,"median":13.0,"zeros":6,"peak":28,"leave_one_out_leads":52},{"name":"Caleb","rank":2,"mean":12.673076923076923,"median":12.0,"zeros":6,"peak":36,"leave_one_out_leads":0},{"name":"Xavier","rank":3,"mean":6.865384615384615,"median":9.0,"zeros":20,"peak":23,"leave_one_out_leads":0},{"name":"Zayne","rank":4,"mean":6.75,"median":1.5,"zeros":26,"peak":54,"leave_one_out_leads":0},{"name":"Rafayel","rank":5,"mean":6.480769230769231,"median":8.0,"zeros":25,"peak":23,"leave_one_out_leads":0}]}}},"replay":{"4-week mean":{"hits":15,"rounds":16},"8-week mean":{"hits":15,"rounds":16},"13-week mean":{"hits":14,"rounds":16},"26-week mean":{"hits":14,"rounds":16},"52-week mean":{"hits":13,"rounds":16},"Expanding mean":{"hits":12,"rounds":16},"Two-component SVD":{"hits":9,"rounds":16}}},"supply":{"merchandise":{"raw":10459,"unique":10141,"latest_creation":"2025-07-04","strict":{"format":"All strict matches","total":7726,"active":3772,"sold":3868,"trading":86,"created_in_window":2839,"active_created_in_window":2022,"active_single_tag":null,"active_known_seller":3461,"sellers":598,"top_ten_listings":1754,"p25_jpy":999.0,"median_jpy":1560.0,"p75_jpy":2500.0},"untagged":3541,"multi_tagged":182,"puzzle_mentions_any_title":0},"puzzles":{"raw":11784,"unique":11771,"latest_creation":"2025-07-04","tagged":{"format":"Puzzle titles","total":11039,"active":9348,"sold":1307,"trading":384,"created_in_window":6409,"active_created_in_window":5152,"active_single_tag":null,"active_known_seller":9205,"sellers":6393,"top_ten_listings":448,"p25_jpy":1250.0,"median_jpy":2199.0,"p75_jpy":3850.0},"game_mentions_any_title":0,"game_and_puzzle":0},"creation_window":["2025-03-30","2025-06-28"],"formats":[{"format":"Can badge","total":1749,"active":791,"sold":941,"trading":17,"created_in_window":588,"active_created_in_window":442,"active_single_tag":757,"active_known_seller":743,"sellers":221,"top_ten_listings":362,"p25_jpy":990.0,"median_jpy":1180.0,"p75_jpy":1900.0},{"format":"Plush","total":1046,"active":798,"sold":234,"trading":14,"created_in_window":424,"active_created_in_window":315,"active_single_tag":795,"active_known_seller":748,"sellers":92,"top_ten_listings":608,"p25_jpy":2280.0,"median_jpy":2658.0,"p75_jpy":4300.0},{"format":"Acrylic stand","total":718,"active":312,"sold":388,"trading":18,"created_in_window":329,"active_created_in_window":198,"active_single_tag":277,"active_known_seller":255,"sellers":107,"top_ten_listings":129,"p25_jpy":1155.0,"median_jpy":1650.0,"p75_jpy":1999.0},{"format":"Postcard","total":642,"active":198,"sold":437,"trading":7,"created_in_window":153,"active_created_in_window":115,"active_single_tag":179,"active_known_seller":197,"sellers":81,"top_ten_listings":118,"p25_jpy":580.0,"median_jpy":790.0,"p75_jpy":1974.0},{"format":"Art board","total":216,"active":172,"sold":41,"trading":3,"created_in_window":149,"active_created_in_window":121,"active_single_tag":146,"active_known_seller":161,"sellers":37,"top_ten_listings":123,"p25_jpy":1144.0,"median_jpy":1500.0,"p75_jpy":1588.0},{"format":"Jigsaw puzzle","total":0,"active":0,"sold":0,"trading":0,"created_in_window":0,"active_created_in_window":0,"active_single_tag":0,"active_known_seller":0,"sellers":0,"top_ten_listings":0,"p25_jpy":null,"median_jpy":null,"p75_jpy":null}]},"pilot":{"inputs":{"price_jpy":2200,"production_pack_jpy":850,"fulfilment_jpy":400,"variable_fee_pct":20,"fixed_cost_jpy":30000,"minimum_units":50,"visitors_per_arm":1000},"base":{"contribution":510.0,"break_even":59,"gate":59,"rate":0.059},"prices":[{"price_jpy":1650,"contribution":70.0,"break_even":429,"gate":429,"rate":0.429},{"price_jpy":1800,"contribution":190.0,"break_even":158,"gate":158,"rate":0.158},{"price_jpy":2000,"contribution":350.0,"break_even":86,"gate":86,"rate":0.086},{"price_jpy":2200,"contribution":510.0,"break_even":59,"gate":59,"rate":0.059},{"price_jpy":2400,"contribution":670.0,"break_even":45,"gate":50,"rate":0.05},{"price_jpy":2600,"contribution":830.0,"break_even":37,"gate":50,"rate":0.05}]}}</script>
+<script>'use strict';
+const byId = id => document.getElementById(id);
+const {interest, supply, pilot} = JSON.parse(byId('data').textContent);
+const integer = n => n.toLocaleString('en-US');
+const yen = n => n === null ? '—' : '¥' + integer(n);
+const colours = {Caleb:'#354fa9', Sylus:'#b14231', Zayne:'#086d61', Xavier:'#89509e', Rafayel:'#976511'};
+const dateText = day => new Date(day + 'T00:00:00Z').toLocaleDateString('en-GB',
+  {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'});
+
+function table(id, headings, rows) {
+  byId(id).innerHTML = '<table><thead><tr>' + headings.map(h => '<th scope="col">' + h + '</th>').join('') +
+    '</tr></thead><tbody>' + rows.map(row => '<tr><th scope="row">' + row[0] + '</th>' +
+    row.slice(1).map(cell => '<td>' + cell + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
+}
+
+function bars(id, items, fmt) {
+  const max = Math.max(...items.map(r => r.value), 1);
+  byId(id).innerHTML = items.map(r => '<div class="barrow"><span>' + r.label +
+    '</span><div class="track"><i style="width:' + (100*r.value/max) + '%;background:' +
+    r.colour + '"></i></div><b>' + fmt(r.value) + '</b></div>').join('');
+}
+
+const period = byId('period'), weeks = byId('weeks'), cursor = byId('cursor');
+Object.keys(interest.windows).forEach(label => {
+  const text = label === 'Aligned quarter' ? 'Before the July snapshot' : label;
+  period.add(new Option(text, label));
+});
+Object.keys(interest.windows[period.value]).forEach(n => weeks.add(new Option(n + ' weeks', n)));
+weeks.value = '13';
+
+function plot(run) {
+  const names = run.rows.slice(0, 2).map(r => r.name);
+  const start = interest.dates.indexOf(run.start);
+  const series = names.map(name => interest.values.slice(start, start + Number(weeks.value))
+    .map(row => row[interest.names.indexOf(name)]));
+  const top = Math.ceil(Math.max(1, ...series.flat()) / 10) * 10;
+  const x = i => 36 + i * 436 / (series[0].length - 1);
+  const y = v => 154 - 136 * v / top;
+  const i = Number(cursor.value);
+  const day = dateText(interest.dates[start+i]);
+  byId('legend').innerHTML = names.map((name,j) => '<span><i style="background:' +
+    colours[name] + '"></i>' + name + (j ? ' · dashed' : '') + '</span>').join('');
+  let svg = '<svg viewBox="0 0 488 174" role="img" aria-label="Weekly search indices for ' +
+    names.join(' and ') + '. Use the slider to read each week.">';
+  for (const mark of [0, top/2, top]) {
+    svg += '<path d="M36 ' + y(mark) + 'h436" stroke="#d6e0e9"/><text x="29" y="' +
+      (y(mark)+5) + '" text-anchor="end" fill="#465d74" font-size="14">' + mark + '</text>';
+  }
+  svg += '<path d="M' + x(i) + ' 12V158" stroke="#6b819b" stroke-dasharray="3 3"/>';
+  series.forEach((s,j) => {
+    const ink = colours[names[j]];
+    svg += '<polyline points="' + s.map((v,k) => x(k) + ',' + y(v)).join(' ') + '" fill="none" stroke="' +
+      ink + '" stroke-linejoin="round" stroke-width="3" ' + (j ? 'stroke-dasharray="7 4"' : '') + '/>' +
+      '<circle cx="' + x(i) + '" cy="' + y(s[i]) + '" r="' + (j ? 4 : 6) + '" fill="' + ink + '"/>';
+  });
+  byId('linechart').innerHTML = svg + '</svg>';
+  const labels = ['Week of ' + day, ...series.map((s,j) => names[j] + ' ' + s[i])];
+  byId('point').innerHTML = labels.map(t => '<span>' + t + '</span>').join('');
+  cursor.setAttribute('aria-valuetext', labels.join(', '));
+}
+
+function showInterest() {
+  const run = interest.windows[period.value][weeks.value];
+  byId('span').textContent = 'Weeks starting ' + dateText(run.start) + ' – ' + dateText(run.last);
+  bars('ranking', run.rows.map(r => ({label:r.name, value:r.mean, colour:colours[r.name]})), n => n.toFixed(2));
+  cursor.max = Number(weeks.value)-1;
+  cursor.value = cursor.max;
+  cursor.oninput = () => plot(run);
+  plot(run);
+  const notes = {
+    'Aligned quarter':'The last full week ends 28 June 2025, before the 4 July listing reference date.',
+    'With overlap week':'The week starting 29 June includes days after the 4 July reference date. Use this as a sensitivity check.',
+    'Later update':'The last exported week may be partial. These readings postdate the marketplace sample.',
+    'Update without last week':'This check drops the potentially partial last week. It still uses a later cutoff than the marketplace sample.'
+  };
+  const top = run.rows.filter(r => r.rank === 1).map(r => r.name);
+  byId('windowNote').textContent = top.join(' and ') + (top.length > 1 ? ' tie for first. ' : ' leads. ') + notes[period.value];
+  table('robust', ['Name','Median','Peak','Zeros','Leads after omissions'], run.rows.map(r =>
+    [r.name,r.median,r.peak,r.zeros,r.leave_one_out_leads + ' / ' + weeks.value]));
+}
+period.onchange = weeks.onchange = showInterest;
+showInterest();
+table('replay', ['Rule','Hits','Periods'], Object.entries(interest.replay).map(([k,v]) => [k,v.hits,v.rounds]));
+
+const merch = supply.merchandise, puzzles = supply.puzzles, measure = byId('measure');
+function showSupply() {
+  const key = measure.value;
+  const rows = [...supply.formats].sort((a,b) => b[key]-a[key]);
+  const count = merch.strict[key] ?? rows.reduce((sum,r) => sum + r[key], 0);
+  byId('base').textContent = integer(count) + ' eligible listings' +
+    (key === 'active_single_tag' ? ' · exactly one tag' : ' · formats may overlap');
+  bars('formats', rows.map(r => ({label:r.format,value:r[key],colour:'#086d61'})), integer);
+  table('prices', ['Format','25th','Median','75th'], rows.map(r =>
+    [r.format, yen(r.p25_jpy), yen(r.median_jpy), yen(r.p75_jpy)]));
+  const notes = {
+    active:'Plush leads by just seven active listings. Ten sellers account for 608 of 748 plush listings with known sellers, so high counts can reflect a few large inventories.',
+    total:'Badges lead when sold and trading listings are included. These statuses span different listing ages and cannot measure a sales rate.',
+    created_in_window:'These listings were created from 30 March through 28 June 2025 and were still visible in the extract. Earlier removals are unknown.',
+    active_created_in_window:'Badges lead among active listings created in the aligned quarter. We only know the status at collection.',
+    active_single_tag:'This view excludes listings with multiple detected formats. A single keyword category can still include bundles.'
+  };
+  byId('supplyNote').textContent = notes[key];
+}
+measure.onchange = showSupply;
+showSupply();
+table('flow', ['Selection','Sylus search','Puzzle search'], [
+  ['Source rows',integer(merch.raw),integer(puzzles.raw)],
+  ['Distinct IDs',integer(merch.unique),integer(puzzles.unique)],
+  ['Game + Sylus / puzzle term',integer(merch.strict.total),integer(puzzles.tagged.total)],
+  ['Active among matches',integer(merch.strict.active),integer(puzzles.tagged.active)],
+  ['Median active ask',yen(merch.strict.median_jpy),yen(puzzles.tagged.median_jpy)]
+]);
+
+const fields = {
+  price_jpy:'Selling price (¥)', production_pack_jpy:'Production and packing (¥)',
+  fulfilment_jpy:'Fulfilment per order (¥)', variable_fee_pct:'Fees and royalties (%)',
+  fixed_cost_jpy:'Fixed costs (¥)', minimum_units:'Supplier minimum (units)',
+  visitors_per_arm:'Visitors per version'
+};
+for (const [k,label] of Object.entries(fields)) {
+  const el = document.createElement('label');
+  el.textContent = label;
+  const input = document.createElement('input');
+  input.id = k;
+  input.type = 'number';
+  input.min = ['price_jpy', 'visitors_per_arm'].includes(k) ? 1 : 0;
+  input.max = k === 'variable_fee_pct' ? 100 : 10000000;
+  input.step = 1;
+  input.required = true;
+  el.append(input);
+  byId('fields').append(el);
+}
+function calculate() {
+  const p = {};
+  const target = byId('target'), reason = byId('reason'), metrics = byId('metrics');
+  metrics.replaceChildren();
+  target.textContent = '—';
+  for (const k of Object.keys(fields)) {
+    const el = byId(k);
+    if (!el.validity.valid) {
+      reason.textContent = 'Enter a whole number between ' + el.min + ' and ' + integer(Number(el.max)) +
+        ' for ' + fields[k].toLowerCase() + '.';
+      return;
+    }
+    p[k] = el.valueAsNumber;
+  }
+  // Work in hundredths of a yen so exact break-even counts stay exact.
+  const margin = p.price_jpy * (100 - p.variable_fee_pct) - 100 * (p.production_pack_jpy + p.fulfilment_jpy);
+  const details = [['Contribution per order', yen(margin/100)]];
+  if (margin <= 0) {
+    reason.textContent = 'Pause. Each order leaves zero or negative contribution. Revisit price or costs.';
+  } else {
+    const breakeven = Math.ceil(100 * p.fixed_cost_jpy / margin);
+    const gate = Math.max(p.minimum_units, breakeven);
+    target.textContent = integer(gate);
+    reason.textContent = gate > p.visitors_per_arm ? 'The target exceeds the number of visitors in this arm.' :
+      gate > breakeven ? 'The supplier minimum sets the order count.' :
+      gate === 0 ? 'No fixed costs or order minimum. Require paid demand before production.' :
+      'This covers the assumed fixed costs and supplier minimum.';
+    details.push(['Break-even orders', integer(breakeven)],
+      ['Required conversion', (100*gate / p.visitors_per_arm).toLocaleString('en-US',{maximumFractionDigits:3}) + '%'],
+      ['Surplus at threshold', yen((gate*margin - p.fixed_cost_jpy*100)/100)]);
+  }
+  metrics.innerHTML = details.map(([k,v]) => '<div class="entry"><span>' + k + '</span><b>' + v + '</b></div>').join('');
+}
+function resetPilot() {
+  for (const [k,val] of Object.entries(pilot.inputs)) byId(k).value = val;
+  calculate();
+}
+byId('inputs').oninput = calculate;
+byId('inputs').onsubmit = event => event.preventDefault();
+byId('reset').onclick = resetPilot;
+resetPilot();
+</script>
+</body></html>
